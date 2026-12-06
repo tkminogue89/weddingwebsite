@@ -1584,3 +1584,4 @@ input:focus-visible, textarea:focus-visible {
 .card__info dd strong { font-weight: 600; }
 /* Aside inside a Travel entry (e.g. the shuttle RSVP reminder), set apart from the lines above */
 .card__aside { display: block; margin-top: 0.75rem; padding: 0.6rem 0.9rem; border-left: 3px solid var(--clay); border-radius: 0 8px 8px 0; background: color-mix(in srgb, var(--clay) 9%, transparent); font-size: 0.93rem; }
+.rsvp__hint { max-width: 640px; margin: 0 auto 1.25rem; font-size: 0.95rem; line-height: 1.55; color: color-mix(in srgb, var(--ink) 80%, transparent); }
