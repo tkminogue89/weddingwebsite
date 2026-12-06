@@ -1582,6 +1582,3 @@ input:focus-visible, textarea:focus-visible {
 
 .card__info--events dt { letter-spacing: 0.1em; }
 .card__info dd strong { font-weight: 600; }
-/* Highlighted note (e.g. "tell us in your RSVP if you're taking the shuttle") */
-.card__callout { margin: 1rem 0 0; padding: 0.75rem 1rem; border-left: 3px solid var(--clay); border-radius: 0 8px 8px 0; background: color-mix(in srgb, var(--clay) 9%, transparent); font-size: 0.97rem; line-height: 1.55; }
-.card__callout strong { font-weight: 700; }
