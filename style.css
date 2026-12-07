@@ -1026,6 +1026,8 @@ html.unlocked .gate { display: none; }
 .faq__item summary::after { content: '+'; color: var(--clay); font-size: 1.6rem; line-height: 1; }
 .faq__item[open] summary::after { content: '–'; }
 .faq__item p { margin: 0.8rem 0 0; }
+.faq__item a { color: var(--clay); text-decoration: underline; text-underline-offset: 2px; }
+.faq__item a:hover, .faq__item a:focus-visible { color: var(--oxblood); }
 
 /* ============================ FOOTER ============================ */
 .footer {
