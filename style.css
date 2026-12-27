@@ -1590,3 +1590,15 @@ input:focus-visible, textarea:focus-visible {
 /* Aside inside a Travel entry (e.g. the shuttle RSVP reminder), set apart from the lines above */
 .card__aside { display: block; margin-top: 0.75rem; padding: 0.6rem 0.9rem; border-left: 3px solid var(--clay); border-radius: 0 8px 8px 0; background: color-mix(in srgb, var(--clay) 9%, transparent); font-size: 0.93rem; }
 .rsvp__hint { max-width: 640px; margin: 0 auto 1.25rem; font-size: 0.95rem; line-height: 1.55; color: color-mix(in srgb, var(--ink) 80%, transparent); }
+
+/* Accommodation: hotel block and Airbnb side by side, equal weight */
+.stay-options { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.25rem; margin-top: 1.25rem; }
+.stay-option { display: flex; flex-direction: column; padding: 1.25rem 1.3rem 1.4rem; border: 1px solid color-mix(in srgb, var(--ink) 14%, transparent); border-radius: 12px; background: color-mix(in srgb, var(--sand) 45%, transparent); }
+.stay-option__title { margin: 0 0 0.35rem; font-weight: 700; font-size: 1.08rem; }
+.stay-option .card__addr { margin-bottom: 0.7rem; }
+.stay-option .card__btn { margin-top: auto; align-self: flex-start; padding: 0.75rem 1.6rem; white-space: nowrap; }
+.stay-option .card__note { margin-bottom: 1.2rem; }
+@media (max-width: 600px) {
+  .stay-option { padding: 1.1rem 1.1rem 1.25rem; }
+  .stay-option .card__btn { font-size: 0.95rem; padding: 0.7rem 1.3rem; }
+}
